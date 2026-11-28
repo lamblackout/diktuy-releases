@@ -2,8 +2,8 @@
   "manifest_version": 1,
   "version": "2.15.0",
   "channel": "stable",
-  "pub_date": "2026-11-28T10:08:34Z",
-  "expires": "2027-05-27T10:08:34Z",
+  "pub_date": "2026-11-28T10:20:53Z",
+  "expires": "2027-05-27T10:20:53Z",
   "min_supported_version": "1.10.0",
   "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.0",
   "platforms": {
@@ -16,6 +16,11 @@
       "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS.dmg",
       "sha256": "590fe162704bd65838a45bf6204d89ad55ea53492383b01b158328306fe855ec",
       "size": 344286789
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS-x86_64.dmg",
+      "sha256": "7353e3d9155a1a1f27320bd9d4b9889d5cc344e2cfd979bbd6591dda4d768a68",
+      "size": 408752535
     },
     "windows-x86_64": {
       "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/DiktuySetup.exe",
@@ -49,6 +54,6 @@
       ]
     }
   },
-  "signature": "fzqHNAwGg7SPyih+N7d7ZkWco3t+YOvJKXN+McQyR0xArVW0SNG2vKzyuq7uR3sSw67gpnhYduK6q69R7LxKCw==",
+  "signature": "s+5V0CDuWEMNmUGF5S9gO/fYvkFyVru6JXN9qNiVzvwvstwx1AMBwMATaP/ppKultGJxQNVBkti/gA4wY8DPCw==",
   "signed_with": "+qcNzVo/"
 }
