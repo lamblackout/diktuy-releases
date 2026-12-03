@@ -1,59 +1,28 @@
 {
   "manifest_version": 1,
-  "version": "2.15.0",
-  "channel": "stable",
-  "pub_date": "2026-11-28T10:20:53Z",
-  "expires": "2027-05-27T10:20:53Z",
+  "version": "2.15.1-beta1",
+  "channel": "beta",
+  "pub_date": "2026-12-03T10:55:34Z",
+  "expires": "2027-06-01T10:55:34Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.0",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.1-beta1",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS.dmg",
-      "sha256": "590fe162704bd65838a45bf6204d89ad55ea53492383b01b158328306fe855ec",
-      "size": 344286789
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1-beta1/Diktuy-macOS.dmg",
+      "sha256": "a8c1d4a6b2ff5b4a0d8d2a4e858844aa1db42e3defc0c6f6408f56904b7776bc",
+      "size": 344420108
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS.dmg",
-      "sha256": "590fe162704bd65838a45bf6204d89ad55ea53492383b01b158328306fe855ec",
-      "size": 344286789
-    },
-    "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS-x86_64.dmg",
-      "sha256": "7353e3d9155a1a1f27320bd9d4b9889d5cc344e2cfd979bbd6591dda4d768a68",
-      "size": 408752535
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1-beta1/Diktuy-macOS.dmg",
+      "sha256": "a8c1d4a6b2ff5b4a0d8d2a4e858844aa1db42e3defc0c6f6408f56904b7776bc",
+      "size": 344420108
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/DiktuySetup.exe",
-      "sha256": "242f43552ca5b401e4861a672fe2b2dc34db471931a14831efb14dc3849e916c",
-      "size": 176512662
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1-beta1/DiktuySetup.exe",
+      "sha256": "f6a0de3289cc07dcb514014f3b374ff436276c52a3eb27609a266ce338087c88",
+      "size": 176639660
     }
   },
-  "notes": {
-    "date": "2026-11-28",
-    "show_whats_new": false,
-    "ru": {
-      "summary": "Доработали окно первого запуска.",
-      "body": [
-        {
-          "text": "Доработали окно первого запуска и «Первые шаги»."
-        },
-        {
-          "text": "Исправили ошибки и улучшили работу приложения."
-        }
-      ]
-    },
-    "en": {
-      "summary": "Improved the first-run setup.",
-      "body": [
-        {
-          "text": "We improved the first-run setup and First steps."
-        },
-        {
-          "text": "Bug fixes and performance improvements."
-        }
-      ]
-    }
-  },
-  "signature": "s+5V0CDuWEMNmUGF5S9gO/fYvkFyVru6JXN9qNiVzvwvstwx1AMBwMATaP/ppKultGJxQNVBkti/gA4wY8DPCw==",
+  "signature": "OrEVCWAfXC+aJZvdpN2MQ5vKVJqPjUN519X4y2hzxng1FvpqUMu+SXZgyuh/bA/TBaFP19j5JGYiO+b6WhZABw==",
   "signed_with": "+qcNzVo/"
 }
