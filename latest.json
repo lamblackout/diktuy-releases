@@ -1,41 +1,36 @@
 {
   "manifest_version": 1,
-  "version": "2.15.0",
+  "version": "2.15.1",
   "channel": "stable",
-  "pub_date": "2026-11-28T10:20:53Z",
-  "expires": "2027-05-27T10:20:53Z",
+  "pub_date": "2026-12-03T20:02:41Z",
+  "expires": "2027-06-01T20:02:41Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.0",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.1",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS.dmg",
-      "sha256": "590fe162704bd65838a45bf6204d89ad55ea53492383b01b158328306fe855ec",
-      "size": 344286789
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/Diktuy-macOS.dmg",
+      "sha256": "d571154955a8e3f0bf8a5d8815e97102d6897898293cdd273495de4c75ef093f",
+      "size": 344410770
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS.dmg",
-      "sha256": "590fe162704bd65838a45bf6204d89ad55ea53492383b01b158328306fe855ec",
-      "size": 344286789
-    },
-    "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/Diktuy-macOS-x86_64.dmg",
-      "sha256": "7353e3d9155a1a1f27320bd9d4b9889d5cc344e2cfd979bbd6591dda4d768a68",
-      "size": 408752535
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/Diktuy-macOS.dmg",
+      "sha256": "d571154955a8e3f0bf8a5d8815e97102d6897898293cdd273495de4c75ef093f",
+      "size": 344410770
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.0/DiktuySetup.exe",
-      "sha256": "242f43552ca5b401e4861a672fe2b2dc34db471931a14831efb14dc3849e916c",
-      "size": 176512662
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/DiktuySetup.exe",
+      "sha256": "8acfa2a7a2e4e47d28dd4f2288f4c9b19b10521cf740acfc71551a0e7c218ce5",
+      "size": 176633074
     }
   },
   "notes": {
-    "date": "2026-11-28",
+    "date": "2026-12-03",
     "show_whats_new": false,
     "ru": {
-      "summary": "Доработали окно первого запуска.",
+      "summary": "Ускорили диктовку.",
       "body": [
         {
-          "text": "Доработали окно первого запуска и «Первые шаги»."
+          "text": "Текст после диктовки появляется быстрее."
         },
         {
           "text": "Исправили ошибки и улучшили работу приложения."
@@ -43,10 +38,10 @@
       ]
     },
     "en": {
-      "summary": "Improved the first-run setup.",
+      "summary": "Faster dictation.",
       "body": [
         {
-          "text": "We improved the first-run setup and First steps."
+          "text": "Text appears faster after you finish dictating."
         },
         {
           "text": "Bug fixes and performance improvements."
@@ -54,6 +49,6 @@
       ]
     }
   },
-  "signature": "s+5V0CDuWEMNmUGF5S9gO/fYvkFyVru6JXN9qNiVzvwvstwx1AMBwMATaP/ppKultGJxQNVBkti/gA4wY8DPCw==",
+  "signature": "JT4lrq/VSSa+M4hwAa8M4FC+9YrNV8i0mwuWf4dsoEyLTeNcFyQNw7GKdBbncO2Vo6OQamk00ENaxaMaz+6WDA==",
   "signed_with": "+qcNzVo/"
 }

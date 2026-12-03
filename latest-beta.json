@@ -1,28 +1,54 @@
 {
   "manifest_version": 1,
-  "version": "2.15.1-beta1",
-  "channel": "beta",
-  "pub_date": "2026-12-03T10:55:34Z",
-  "expires": "2027-06-01T10:55:34Z",
+  "version": "2.15.1",
+  "channel": "stable",
+  "pub_date": "2026-12-03T20:02:41Z",
+  "expires": "2027-06-01T20:02:41Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.1-beta1",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.1",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1-beta1/Diktuy-macOS.dmg",
-      "sha256": "a8c1d4a6b2ff5b4a0d8d2a4e858844aa1db42e3defc0c6f6408f56904b7776bc",
-      "size": 344420108
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/Diktuy-macOS.dmg",
+      "sha256": "d571154955a8e3f0bf8a5d8815e97102d6897898293cdd273495de4c75ef093f",
+      "size": 344410770
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1-beta1/Diktuy-macOS.dmg",
-      "sha256": "a8c1d4a6b2ff5b4a0d8d2a4e858844aa1db42e3defc0c6f6408f56904b7776bc",
-      "size": 344420108
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/Diktuy-macOS.dmg",
+      "sha256": "d571154955a8e3f0bf8a5d8815e97102d6897898293cdd273495de4c75ef093f",
+      "size": 344410770
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1-beta1/DiktuySetup.exe",
-      "sha256": "f6a0de3289cc07dcb514014f3b374ff436276c52a3eb27609a266ce338087c88",
-      "size": 176639660
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/DiktuySetup.exe",
+      "sha256": "8acfa2a7a2e4e47d28dd4f2288f4c9b19b10521cf740acfc71551a0e7c218ce5",
+      "size": 176633074
     }
   },
-  "signature": "OrEVCWAfXC+aJZvdpN2MQ5vKVJqPjUN519X4y2hzxng1FvpqUMu+SXZgyuh/bA/TBaFP19j5JGYiO+b6WhZABw==",
+  "notes": {
+    "date": "2026-12-03",
+    "show_whats_new": false,
+    "ru": {
+      "summary": "Ускорили диктовку.",
+      "body": [
+        {
+          "text": "Текст после диктовки появляется быстрее."
+        },
+        {
+          "text": "Исправили ошибки и улучшили работу приложения."
+        }
+      ]
+    },
+    "en": {
+      "summary": "Faster dictation.",
+      "body": [
+        {
+          "text": "Text appears faster after you finish dictating."
+        },
+        {
+          "text": "Bug fixes and performance improvements."
+        }
+      ]
+    }
+  },
+  "signature": "JT4lrq/VSSa+M4hwAa8M4FC+9YrNV8i0mwuWf4dsoEyLTeNcFyQNw7GKdBbncO2Vo6OQamk00ENaxaMaz+6WDA==",
   "signed_with": "+qcNzVo/"
 }
