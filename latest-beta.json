@@ -1,41 +1,39 @@
 {
   "manifest_version": 1,
-  "version": "2.15.1",
+  "version": "2.16.0",
   "channel": "stable",
-  "pub_date": "2026-12-03T20:03:40Z",
-  "expires": "2027-06-01T20:03:40Z",
+  "pub_date": "2026-12-07T12:35:40Z",
+  "expires": "2027-06-05T12:35:40Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.15.1",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.16.0",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/Diktuy-macOS.dmg",
-      "sha256": "d571154955a8e3f0bf8a5d8815e97102d6897898293cdd273495de4c75ef093f",
-      "size": 344410770
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.16.0/Diktuy-macOS.dmg",
+      "sha256": "037d35266acda80e6bfc1a3fabf31f5335ba03217a246dae35730c2af14d4ccd",
+      "size": 344462331
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/Diktuy-macOS.dmg",
-      "sha256": "d571154955a8e3f0bf8a5d8815e97102d6897898293cdd273495de4c75ef093f",
-      "size": 344410770
-    },
-    "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/Diktuy-macOS-x86_64.dmg",
-      "sha256": "b398b92a017e753c75bd26252e12a89561fcc6f6919b07ce7569167f21701127",
-      "size": 408802441
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.16.0/Diktuy-macOS.dmg",
+      "sha256": "037d35266acda80e6bfc1a3fabf31f5335ba03217a246dae35730c2af14d4ccd",
+      "size": 344462331
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.15.1/DiktuySetup.exe",
-      "sha256": "8acfa2a7a2e4e47d28dd4f2288f4c9b19b10521cf740acfc71551a0e7c218ce5",
-      "size": 176633074
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.16.0/DiktuySetup.exe",
+      "sha256": "e1f0173e9c539bc4b4fc56877f9f1595e7a7c17319c9bcb31ed25da008337357",
+      "size": 176666465
     }
   },
   "notes": {
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "show_whats_new": false,
     "ru": {
-      "summary": "Ускорили диктовку.",
+      "summary": "Диктуй работает с включённым VPN.",
       "body": [
         {
-          "text": "Текст после диктовки появляется быстрее."
+          "text": "Диктуй работает с включённым VPN. Ничего настраивать не нужно."
+        },
+        {
+          "text": "Обновили окно записи."
         },
         {
           "text": "Исправили ошибки и улучшили работу приложения."
@@ -43,10 +41,13 @@
       ]
     },
     "en": {
-      "summary": "Faster dictation.",
+      "summary": "Diktuy works with your VPN on.",
       "body": [
         {
-          "text": "Text appears faster after you finish dictating."
+          "text": "Diktuy works with your VPN on. No setup needed."
+        },
+        {
+          "text": "We refreshed the recording window."
         },
         {
           "text": "Bug fixes and performance improvements."
@@ -54,6 +55,6 @@
       ]
     }
   },
-  "signature": "OH+X0kw5+MIC/6X5QKcPB5Hk7lb62HWCJQqdrsot97MLlTtfqtO9d6u22X/kKd7WwZG9zoujwmbWJ6ABpP59CA==",
+  "signature": "8EMXDYSHCu3Se7jKQsTy9GRMU5U8ulNcNgE4UQ7YW1YaXEJPBhLArM6m3/SkttIme+5DbamKH2troV8y7K36Dw==",
   "signed_with": "+qcNzVo/"
 }
