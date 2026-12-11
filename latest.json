@@ -1,65 +1,48 @@
 {
   "manifest_version": 1,
-  "version": "2.17.0",
+  "version": "2.17.1",
   "channel": "stable",
-  "pub_date": "2026-12-08T14:04:09Z",
-  "expires": "2027-06-06T14:04:09Z",
+  "pub_date": "2026-12-11T19:14:36Z",
+  "expires": "2027-06-09T19:14:36Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.17.0",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.17.1",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.0/Diktuy-macOS.dmg",
-      "sha256": "7a663e60e4c6d1761ffafb2a7630a62495b7dd5ab20eaabdafc60034891dba86",
-      "size": 344589257
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.1/Diktuy-macOS.dmg",
+      "sha256": "2f0de3498e704a6702fc9ef808a192689fb4a296b6388e67aa321f50784534e6",
+      "size": 341067537
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.0/Diktuy-macOS.dmg",
-      "sha256": "7a663e60e4c6d1761ffafb2a7630a62495b7dd5ab20eaabdafc60034891dba86",
-      "size": 344589257
-    },
-    "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.0/Diktuy-macOS-x86_64.dmg",
-      "sha256": "bc2fcff37dc96915bedb53585d1d1fd9d59691f87f3e45b42471832e81c1a593",
-      "size": 408968791
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.1/Diktuy-macOS.dmg",
+      "sha256": "2f0de3498e704a6702fc9ef808a192689fb4a296b6388e67aa321f50784534e6",
+      "size": 341067537
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.0/DiktuySetup.exe",
-      "sha256": "635981f3c58441c9500a64a320e1dfb20dfac771fd84f947077c0808b4b5b842",
-      "size": 176717116
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.1/DiktuySetup.exe",
+      "sha256": "4494cc36d9ed15151734e6dcc27bff2b3b7f7db85ae22ba15569c556dd339793",
+      "size": 176256357
     }
   },
   "notes": {
-    "date": "2026-12-08",
-    "show_whats_new": true,
+    "date": "2026-12-11",
+    "show_whats_new": false,
     "ru": {
-      "summary": "Встречи сами получают названия.",
+      "summary": "Исправили ошибки и улучшили работу приложения.",
       "body": [
-        {
-          "text": "Встречи сами получают названия по содержанию, а список встреч разбит по дням."
-        },
-        {
-          "text": "Доработали окно записи."
-        },
         {
           "text": "Исправили ошибки и улучшили работу приложения."
         }
       ]
     },
     "en": {
-      "summary": "Meetings now name themselves.",
+      "summary": "Bug fixes and performance improvements.",
       "body": [
-        {
-          "text": "Meetings get titles based on what was discussed, and the meetings list is grouped by day."
-        },
-        {
-          "text": "We improved the recording window."
-        },
         {
           "text": "Bug fixes and performance improvements."
         }
       ]
     }
   },
-  "signature": "MQsricIF01eWx7IADOjTgSVQJdYhziDLFzQAQL/anCZ15uU15DTxeKWmZDjBoFIE04CZEEiV7UhhyjE5j7NyAw==",
+  "signature": "nfzRRlrFbOefgviu2G1s/+Ir4++j0JF1DFj0koPHykRv0ElvZ5NYm287UBiEez5zwtnla9YGsfXKHyr6afJjBg==",
   "signed_with": "+qcNzVo/"
 }
