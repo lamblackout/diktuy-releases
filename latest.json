@@ -1,53 +1,48 @@
 {
   "manifest_version": 1,
-  "version": "2.17.1",
+  "version": "2.17.2",
   "channel": "stable",
-  "pub_date": "2026-12-11T20:13:59Z",
-  "expires": "2027-06-09T20:13:59Z",
+  "pub_date": "2026-12-12T19:45:46Z",
+  "expires": "2027-06-10T19:45:46Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.17.1",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.17.2",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.1/Diktuy-macOS.dmg",
-      "sha256": "2f0de3498e704a6702fc9ef808a192689fb4a296b6388e67aa321f50784534e6",
-      "size": 341067537
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.2/Diktuy-macOS.dmg",
+      "sha256": "8d10fa48f07137457792d638a7a2fbad7947579d1a81f3e366abedc7aba17491",
+      "size": 344623748
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.1/Diktuy-macOS.dmg",
-      "sha256": "2f0de3498e704a6702fc9ef808a192689fb4a296b6388e67aa321f50784534e6",
-      "size": 341067537
-    },
-    "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.1/Diktuy-macOS-x86_64.dmg",
-      "sha256": "81222e039105a6be8b9be969617027bd2d8718da34869b4562b3734339ef3083",
-      "size": 405430535
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.2/Diktuy-macOS.dmg",
+      "sha256": "8d10fa48f07137457792d638a7a2fbad7947579d1a81f3e366abedc7aba17491",
+      "size": 344623748
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.1/DiktuySetup.exe",
-      "sha256": "4494cc36d9ed15151734e6dcc27bff2b3b7f7db85ae22ba15569c556dd339793",
-      "size": 176256357
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.2/DiktuySetup.exe",
+      "sha256": "b1e42bf5aab51f290c85685b98191d58ae2011259947238271d17235d5fb3304",
+      "size": 176774888
     }
   },
   "notes": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "show_whats_new": false,
     "ru": {
-      "summary": "Исправили ошибки и улучшили работу приложения.",
+      "summary": "Исправили расшифровку на компьютере.",
       "body": [
         {
-          "text": "Исправили ошибки и улучшили работу приложения."
+          "text": "Исправили расшифровку на компьютере."
         }
       ]
     },
     "en": {
-      "summary": "Bug fixes and performance improvements.",
+      "summary": "Fixed on-device transcription.",
       "body": [
         {
-          "text": "Bug fixes and performance improvements."
+          "text": "Fixed on-device transcription."
         }
       ]
     }
   },
-  "signature": "d5PSvUiZngXYs3NKtxLsXB7i1BhhNnBT7RnraZBuk9DXx1f2/uX5eSyfr11u+GU0jWk6l5IuLL8qtauRhh38Aw==",
+  "signature": "Tmw1/2kFjW38wllsyOfLi4DNp//NP099QS4peDgZtv1YrH7MLwvimhWdBjaAQoBATMowlS9pK/OYNcnf29/rCw==",
   "signed_with": "+qcNzVo/"
 }
