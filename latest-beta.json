@@ -1,53 +1,54 @@
 {
   "manifest_version": 1,
-  "version": "2.17.2",
+  "version": "2.18.0",
   "channel": "stable",
-  "pub_date": "2026-12-12T19:53:16Z",
-  "expires": "2027-06-10T19:53:16Z",
+  "pub_date": "2026-12-15T10:22:56Z",
+  "expires": "2027-06-13T10:22:56Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.17.2",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.18.0",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.2/Diktuy-macOS.dmg",
-      "sha256": "8d10fa48f07137457792d638a7a2fbad7947579d1a81f3e366abedc7aba17491",
-      "size": 344623748
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.18.0/Diktuy-macOS.dmg",
+      "sha256": "dd570c2ae25125fff3d27b9b5ab6fca9ede16e7a916626ae3b0b259b64f21da0",
+      "size": 344650404
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.2/Diktuy-macOS.dmg",
-      "sha256": "8d10fa48f07137457792d638a7a2fbad7947579d1a81f3e366abedc7aba17491",
-      "size": 344623748
-    },
-    "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.2/Diktuy-macOS-x86_64.dmg",
-      "sha256": "29c0280d18a961cb59acc1b0ea4a22a965e873761dbf3f26bafb02cba906bdc7",
-      "size": 408947963
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.18.0/Diktuy-macOS.dmg",
+      "sha256": "dd570c2ae25125fff3d27b9b5ab6fca9ede16e7a916626ae3b0b259b64f21da0",
+      "size": 344650404
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.17.2/DiktuySetup.exe",
-      "sha256": "b1e42bf5aab51f290c85685b98191d58ae2011259947238271d17235d5fb3304",
-      "size": 176774888
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.18.0/DiktuySetup.exe",
+      "sha256": "2e979c84ccd75a33548ed4e3addff531a33bf10b93fbb6379fd4d1fd8f89ed60",
+      "size": 176816164
     }
   },
   "notes": {
-    "date": "2026-12-12",
+    "date": "2026-12-15",
     "show_whats_new": false,
     "ru": {
-      "summary": "Исправили расшифровку на компьютере.",
+      "summary": "Диктуй теперь на Android.",
       "body": [
         {
-          "text": "Исправили расшифровку на компьютере."
+          "text": "Диктуй теперь на Android: голосовой ввод и запись встреч на телефоне. Приложение есть в RuStore."
+        },
+        {
+          "text": "Исправили ошибки и улучшили работу приложения."
         }
       ]
     },
     "en": {
-      "summary": "Fixed on-device transcription.",
+      "summary": "Diktuy is now on Android.",
       "body": [
         {
-          "text": "Fixed on-device transcription."
+          "text": "Diktuy is now on Android: voice typing and meeting recording on your phone. Available on RuStore."
+        },
+        {
+          "text": "Bug fixes and performance improvements."
         }
       ]
     }
   },
-  "signature": "JanhqNvJ4ozXowAoNrEoMeJIuNExv1W1C03Sw7Aotv8M/YlX3eJt25WmhhjkCv0vkrXOhmrtUK/xxUq0sGsqBg==",
+  "signature": "VZQNyaEy7fUZSbiTQud8frPn4zUpAAsuxUKTKLxJEyYeOZdLyMQp4aNM3z1JgFgxe3u3BoFh9TXMxtZ0VmYHAw==",
   "signed_with": "+qcNzVo/"
 }
