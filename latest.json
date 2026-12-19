@@ -1,47 +1,45 @@
 {
   "manifest_version": 1,
-  "version": "2.19.0",
+  "version": "2.20.0",
   "channel": "stable",
-  "pub_date": "2026-12-16T15:16:56Z",
-  "expires": "2027-06-14T15:16:56Z",
+  "pub_date": "2026-12-19T10:03:44Z",
+  "expires": "2027-06-17T10:03:44Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.19.0",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.20.0",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.19.0/Diktuy-macOS.dmg",
-      "sha256": "8e7a454427f66442faf65a2e031989c83a2a33334b70e8427d14ce7058014f8f",
-      "size": 344740917
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.20.0/Diktuy-macOS.dmg",
+      "sha256": "049da3bf3b28455bba114cd4f583b80a81bc558ac7d8e63530d5c35c978e6155",
+      "size": 344867740
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.19.0/Diktuy-macOS.dmg",
-      "sha256": "8e7a454427f66442faf65a2e031989c83a2a33334b70e8427d14ce7058014f8f",
-      "size": 344740917
-    },
-    "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.19.0/Diktuy-macOS-x86_64.dmg",
-      "sha256": "b1b996eb098c937ffc7666c452cb0d764780c5bfa3b0214e4d0ff0bc35d7aa86",
-      "size": 409130943
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.20.0/Diktuy-macOS.dmg",
+      "sha256": "049da3bf3b28455bba114cd4f583b80a81bc558ac7d8e63530d5c35c978e6155",
+      "size": 344867740
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.19.0/DiktuySetup.exe",
-      "sha256": "359a87a5948ee823161c52b89881e82e363337ae1641ad47dca09b3d9eb32e18",
-      "size": 176847051
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.20.0/DiktuySetup.exe",
+      "sha256": "308f667f3795894e90e02cd05afbefa456243883f115886a98450977e5d6d371",
+      "size": 176913752
     }
   },
   "notes": {
-    "date": "2026-12-16",
-    "show_whats_new": true,
+    "date": "2026-12-19",
+    "show_whats_new": false,
     "ru": {
-      "summary": "Диктовка без лимита, бесплатно навсегда.",
+      "summary": "Обновили настройки и ускорили работу приложения.",
       "body": [
         {
-          "text": "Диктуйте без лимита, бесплатно и навсегда. Когда минуты в облаке заканчиваются, диктовка продолжается на компьютере."
+          "text": "Обновили настройки: теперь они разбиты на вкладки."
         },
         {
-          "text": "В настройках можно выбрать, где распознавать речь: в облаке, на компьютере или на своём сервере."
+          "text": "Теперь модель распознавания можно выбрать в разделе «Обзор»."
         },
         {
-          "text": "Знаки препинания можно ставить голосом."
+          "text": "Ускорили работу приложения и разделов «История» и «Встречи»."
+        },
+        {
+          "text": "Снизили нагрузку на компьютер."
         },
         {
           "text": "Исправили ошибки и улучшили работу приложения."
@@ -49,16 +47,19 @@
       ]
     },
     "en": {
-      "summary": "Unlimited dictation, free forever.",
+      "summary": "Refreshed settings and a faster app.",
       "body": [
         {
-          "text": "Dictate without limits, free forever. When your cloud minutes run out, dictation continues on your computer."
+          "text": "Refreshed settings, now organized into tabs."
         },
         {
-          "text": "Choose where speech is recognized: in the cloud, on your computer, or on your own server."
+          "text": "You can now choose the recognition model in Overview."
         },
         {
-          "text": "You can now dictate punctuation."
+          "text": "The app is faster, including History and Meetings."
+        },
+        {
+          "text": "Diktuy is lighter on your computer."
         },
         {
           "text": "Bug fixes and performance improvements."
@@ -66,6 +67,6 @@
       ]
     }
   },
-  "signature": "olFcicnlcz5AeKR4tKehUxheoLkfVWjMTde96kkptIof9IjPP2mxZ2jzgnv6WfDnfj4+K3kllLsmcpbpV1EyAw==",
+  "signature": "5RZ0XAlrnVbquVcsbl73Bt8ohVXeBOTInVwlmT4cr+o7eQAX5VBddmca5sgdPl2IsfKy9y9NvhS3vh2key93Bg==",
   "signed_with": "+qcNzVo/"
 }
