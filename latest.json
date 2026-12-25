@@ -1,47 +1,53 @@
 {
   "manifest_version": 1,
-  "version": "2.23.0",
+  "version": "2.22.0",
   "channel": "stable",
-  "pub_date": "2026-12-25T21:42:01Z",
-  "expires": "2027-06-23T21:42:01Z",
+  "pub_date": "2026-12-22T09:51:45Z",
+  "expires": "2027-06-20T09:51:45Z",
   "min_supported_version": "1.10.0",
-  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.23.0",
+  "notes_url": "https://github.com/lamblackout/diktuy-releases/releases/tag/v2.22.0",
   "platforms": {
     "darwin": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.23.0/Diktuy-macOS.dmg",
-      "sha256": "0b3463f84a65759266911d1c21ebbb1ebd8b5c5d0d6cf78dd5cc631f9a7621ae",
-      "size": 345150204
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.22.0/Diktuy-macOS.dmg",
+      "sha256": "335acbb26d8c4dc595241ff27966873c4bec16d409609411a422c4d4f2badde6",
+      "size": 344930503
     },
     "darwin-arm64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.23.0/Diktuy-macOS.dmg",
-      "sha256": "0b3463f84a65759266911d1c21ebbb1ebd8b5c5d0d6cf78dd5cc631f9a7621ae",
-      "size": 345150204
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.22.0/Diktuy-macOS.dmg",
+      "sha256": "335acbb26d8c4dc595241ff27966873c4bec16d409609411a422c4d4f2badde6",
+      "size": 344930503
     },
     "darwin-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.23.0/Diktuy-macOS-x86_64.dmg",
-      "sha256": "a15b49ff13bf497fd92722d9e3b6bb374cffe74bd5b89fa73c926411db31e788",
-      "size": 409497351
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.22.0/Diktuy-macOS-x86_64.dmg",
+      "sha256": "af8541b8b297f83aad6f47b1475545b466ed0e8e4debb739396803a63eeb2ee8",
+      "size": 409283039
     },
     "windows-x86_64": {
-      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.23.0/DiktuySetup.exe",
-      "sha256": "2e1b9972755a94554c023ec104d86e3422130bb332912e3f88637294fd466a09",
-      "size": 177073467
+      "url": "https://github.com/lamblackout/diktuy-releases/releases/download/v2.22.0/DiktuySetup.exe",
+      "sha256": "4b8bac5a84ffcd81506fd83ef9ece88af4f37a28e0cec9b54b0ee7ca9a359cb2",
+      "size": 176950011
     }
   },
   "notes": {
-    "date": "2026-12-26",
+    "date": "2026-12-22",
     "show_whats_new": false,
     "ru": {
-      "summary": "«Словарь» работает и при распознавании на компьютере.",
+      "summary": "История на первом экране, встречи и файлы распознаются точнее.",
       "body": [
         {
-          "text": "«Словарь» теперь работает и при распознавании на компьютере. Добавьте в него имена, названия и термины, чтобы Диктуй точнее их распознавал. «Словарь» доступен на тарифах «Профи» и «Макс»."
+          "text": "Приложение теперь открывается на «Истории»: последние диктовки сразу под рукой."
         },
         {
-          "text": "В «Файлах» можно указать, сколько человек говорит на записи. Включите «Распознавать спикеров» и выберите число."
+          "text": "Отменённую диктовку можно вернуть, она сохраняется в «Истории». Esc во время записи отменяет только диктовку."
         },
         {
-          "text": "Диктуй больше не принимает диктовку в браузере за встречу."
+          "text": "Встречи и файлы на компьютере теперь распознаёт новая модель GigaAM v4. Она точнее, быстрее и понимает английский."
+        },
+        {
+          "text": "Улучшили разделение по собеседникам во встречах. Если дать нескольким говорящим одно имя, они станут одним участником."
+        },
+        {
+          "text": "Улучшили автозамену: после почты, сайта или телефона больше нет лишней точки."
         },
         {
           "text": "Исправили ошибки и улучшили работу приложения."
@@ -49,16 +55,22 @@
       ]
     },
     "en": {
-      "summary": "Dictionary now works with on-device recognition.",
+      "summary": "History comes first, and meetings and files are more accurate.",
       "body": [
         {
-          "text": "Dictionary now works with on-device recognition too. Add names, titles and terms so Diktuy recognizes them more accurately. Dictionary is available on the Pro and Max plans."
+          "text": "The app now opens on History, with your latest dictations right at hand."
         },
         {
-          "text": "In Files, you can now set how many people are speaking in a recording. Turn on “Recognize speakers” and choose the number."
+          "text": "Canceled dictations are kept in History and can be restored. Pressing Esc while recording cancels only the dictation."
         },
         {
-          "text": "Diktuy no longer mistakes dictation in a browser for a meeting."
+          "text": "Meetings and files on your computer now use the new GigaAM v4 model. It's more accurate, faster and understands English."
+        },
+        {
+          "text": "Better speaker separation in meetings. Give several speakers the same name to merge them into one participant."
+        },
+        {
+          "text": "Smarter text replacements: no extra period after an email, website or phone number."
         },
         {
           "text": "Bug fixes and performance improvements."
@@ -66,6 +78,6 @@
       ]
     }
   },
-  "signature": "VAHWWq0uvHvc3s6evoV5Z8wEaoiirHP16emyHI0NqJJ37tR0p35pi71fnF3ixWyiMbKi63UUW37K/H2Ppd8vDQ==",
+  "signature": "TkUVgweYy7xFP59G0mGw9sgeW1WkBh6Sqw8wfZIm1No8zcJ5/N3Ml8hw45mZiVmPNnI4QLu+FRxqfd8ZA81LAQ==",
   "signed_with": "+qcNzVo/"
 }
